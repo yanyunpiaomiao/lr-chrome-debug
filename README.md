@@ -1,6 +1,6 @@
 # lr-chrome-debug
 
-简体中文 · [English](README.en.md)
+简体中文 · [English](README.en.md) · [下载 0.1.1 使用包](https://github.com/yanyunpiaomiao/lr-chrome-debug/releases/download/v0.1.1/lr-chrome-debug-0.1.1.zip) · [MIT](LICENSE)
 
 在一个 Chrome 标签页里，把选中的网关请求转发到本机或局域网服务。其他标签页和未选中的服务仍走原网关。扩展使用 Manifest V3，无需本地代理进程。
 

@@ -1,6 +1,6 @@
 # lr-chrome-debug
 
-[简体中文](README.md) · English
+[简体中文](README.md) · English · [Download v0.1.1 ZIP](https://github.com/yanyunpiaomiao/lr-chrome-debug/releases/download/v0.1.1/lr-chrome-debug-0.1.1.zip) · [MIT](LICENSE)
 
 Redirect selected gateway requests from one Chrome tab to services on your laptop or LAN. Other tabs and unselected services keep using the gateway. This Manifest V3 extension runs without a separate proxy process.
 
