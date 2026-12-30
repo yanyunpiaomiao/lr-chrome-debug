@@ -1,0 +1,30 @@
+*{box-sizing:border-box}
+body{margin:0;width:430px;color:#17293b;background:#fff;font:13px/1.5 "Segoe UI","Microsoft YaHei",sans-serif}
+header,.brand,.heading,footer,.actions,.scope div{display:flex;align-items:center;justify-content:space-between}
+header{padding:17px 20px 15px;border-bottom:1px solid #e7edf1}
+.brand{gap:9px}.brand span{font:600 11px "Segoe UI";letter-spacing:.13em;color:#728396}
+h1,h2,p{margin:0}h1{font-size:18px}h2{font-size:14px}
+strong{font-weight:500;font-size:12px;color:#5a7084;border-radius:20px;background:#eff3f6;padding:4px 10px}
+strong:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:currentColor;margin:0 6px 2px 0}
+strong.on{background:#dcf7ee;color:#086b55}
+main{padding:16px 20px 12px}
+.scope{border-radius:10px;padding:11px 14px;background:#152c40;color:#fff}
+.scope div+div{margin-top:6px}.scope span{font-size:12px;color:#adc5d5}
+code,input[type=text]{font:13px Consolas,monospace}code{color:#eff8fe}#gateway{color:#74e5c6}
+.heading{margin:18px 0 9px}button{border:0;border-radius:7px;font:inherit;font-weight:600;cursor:pointer;background:none;color:#08765f;padding:0}
+button:disabled{opacity:.5;cursor:default}button:not(:disabled):hover{filter:brightness(.89)}
+.table{border:1px solid #dfe6eb;border-radius:9px;overflow:hidden}
+.row{display:grid;grid-template-columns:22px 1fr 161px 19px;gap:6px;align-items:center;padding:8px 10px}
+.labels{font-size:12px;color:#587086;background:#f3f6f8;padding-block:6px}.labels span{padding-left:5px}
+#rows{max-height:222px;overflow-y:auto;scrollbar-width:thin}
+.entry{border-top:1px solid #ecf0f4;min-height:46px}.entry:has(:checked){background:#f2fcf8}
+input{min-width:0}input[type=text]{width:100%;background:transparent;color:#2d475a;border:1px solid transparent;padding:5px 4px;border-radius:4px}
+input[type=text]:hover{border-color:#ccdae1;background:white}
+input[type=checkbox]{margin:0 1px;accent-color:#06836b;width:15px;height:15px;cursor:pointer}
+:focus-visible{outline:2px solid #0b917f;outline-offset:0}
+.remove{color:#798e9e;font-size:18px;font-weight:400}.remove:hover{color:#ae3327}
+#tip,#message,footer{font-size:12px;color:#586f80}
+#tip{margin-top:12px}#message{margin-top:6px;color:#136a5a;overflow-wrap:anywhere}#message.error{color:#a84319}
+.actions{gap:10px;margin:15px 0 10px}.actions button{height:39px;padding:0 16px}
+#stop{border:1px solid #c7d3dd;color:#344f63}.primary{background:#087a65;color:#fff;flex:1}
+footer{color:#728495;font-size:11px}

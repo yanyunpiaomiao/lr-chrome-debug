@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "lr-chrome-debug",
+  "version": "0.1.1",
+  "minimum_chrome_version": "120",
+  "description": "将当前 dev 标签页选中的采购、产品等网关请求转到指定本机或内网服务。",
+  "action": {
+    "default_title": "LR 本地联调",
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "16": "icon16.png",
+    "32": "icon32.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "background": {
+    "service_worker": "worker.js",
+    "type": "module"
+  },
+  "permissions": [
+    "activeTab",
+    "storage",
+    "declarativeNetRequestWithHostAccess"
+  ],
+  "host_permissions": [
+    "http://dev.example.test/*",
+    "http://192.168.1.20/*",
+    "http://127.0.0.1/*"
+  ],
+  "optional_host_permissions": [
+    "http://*/*"
+  ]
+}

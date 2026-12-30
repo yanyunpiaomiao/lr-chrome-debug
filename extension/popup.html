@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LR 本地联调</title>
+<link rel="stylesheet" href="popup.css">
+<script src="popup.js" type="module"></script>
+</head>
+<body>
+<header><div class="brand"><img src="icon48.png" width="32" height="32" alt=""><h1>本地联调</h1><span>LR</span></div><strong id="state">未启用</strong></header>
+<main>
+  <section class="scope">
+    <div><span>当前页面</span><code id="origin">—</code></div>
+    <div><span>开发网关</span><code id="gateway"></code></div>
+  </section>
+  <div class="heading"><h2>服务转发</h2><button id="add">＋ 添加服务</button></div>
+  <div class="table">
+    <div class="row labels"><span></span><span>服务名</span><span>目标 IP 与端口</span><span></span></div>
+    <div id="rows"></div>
+  </div>
+  <p id="tip">仅转发勾选服务的 Fetch / XHR 请求。未勾选的请求仍走开发网关。</p>
+  <div id="message" role="status"></div>
+  <div class="actions"><button id="stop" hidden>停止联调</button><button class="primary" id="start" disabled>在当前页启用</button></div>
+  <footer><span id="note">关闭标签页后自动停止</span><span>v0.1.1</span></footer>
+</main>
+<template id="item">
+<div class="row entry">
+  <input type="checkbox" aria-label="启用此服务">
+  <input type="text" spellcheck="false" placeholder="lr-service" aria-label="服务名" maxlength="53">
+  <input type="text" spellcheck="false" placeholder="127.0.0.1:9095" aria-label="目标地址" maxlength="21">
+  <button class="remove" title="删除此服务" aria-label="删除此服务">×</button>
+</div>
+</template>
+</body></html>

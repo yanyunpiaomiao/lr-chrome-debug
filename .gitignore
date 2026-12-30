@@ -1,0 +1,7 @@
+/local/
+/verify/node_modules/
+/verify/test-build/
+*.zip
+*.log
+.idea/
+.vscode/
